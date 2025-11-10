@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ URL Shortener ✨</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+    <h1>🔗 URL Shortener</h1>
+    <input id="urlInput" type="text" placeholder="Enter your long URL" />
+    <button onclick="shortenUrl()">Shorten</button>
+    <div class="loader" id="loader"></div>
+    <p id="result"></p>
+
+    <input id="searchInput" type="text" placeholder="Search by original URL or code..." oninput="filterHistory()" />
+
+    <table id="historyTable">
+        <thead>
+            <tr>
+                <th>Original URL</th>
+                <th>Short URL</th>
+                <th>Created At</th>
+                <th class="action-cell">Actions</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <script src="/js/app.js"></script>
+
+</body>
+</html>
